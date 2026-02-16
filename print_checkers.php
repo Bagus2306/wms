@@ -1,0 +1,316 @@
+<?php
+require_once 'config/config.php';
+
+if (!isAdmin()) {
+    header("Location: index.php");
+    exit();
+}
+
+$database = new Database();
+$db = $database->getConnection();
+
+$type = isset($_GET['type']) ? $_GET['type'] : 'print';
+$auto_print = isset($_GET['auto_print']) ? $_GET['auto_print'] : 0;
+
+// Get all checkers with statistics
+$query = "SELECT c.*, 
+                 (SELECT COUNT(*) FROM rm_inbound WHERE inisial_checker = c.inisial_checker) as total_rm_inbound,
+                 (SELECT COUNT(*) FROM pm_inbound WHERE inisial_checker = c.inisial_checker) as total_pm_inbound,
+                 (SELECT COUNT(*) FROM fg_inbound WHERE inisial_checker = c.inisial_checker) as total_fg_inbound,
+                 (SELECT COUNT(*) FROM rm_outbound WHERE inisial_checker = c.inisial_checker) as total_rm_outbound,
+                 (SELECT COUNT(*) FROM pm_outbound WHERE inisial_checker = c.inisial_checker) as total_pm_outbound,
+                 (SELECT COUNT(*) FROM fg_outbound WHERE inisial_checker = c.inisial_checker) as total_fg_outbound
+          FROM checkers c
+          ORDER BY c.created_at DESC";
+
+$stmt = $db->prepare($query);
+$stmt->execute();
+$checkers = $stmt->fetchAll(PDO::FETCH_ASSOC);
+
+// Get statistics
+$query = "SELECT 
+            COUNT(*) as total,
+            SUM(CASE WHEN is_active = 1 THEN 1 ELSE 0 END) as active,
+            SUM(CASE WHEN is_active = 0 THEN 1 ELSE 0 END) as inactive
+          FROM checkers";
+$stmt = $db->prepare($query);
+$stmt->execute();
+$stats = $stmt->fetch(PDO::FETCH_ASSOC);
+?>
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title><?php echo $type == 'pdf' ? 'PDF' : 'Print'; ?> - Daftar Checker</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Courier New', monospace, Arial, sans-serif;
+            background: white;
+            padding: 20px;
+        }
+        
+        .header {
+            text-align: center;
+            margin-bottom: 30px;
+            border-bottom: 2px solid #000;
+            padding-bottom: 20px;
+        }
+        
+        .header h1 {
+            font-size: 24px;
+            margin-bottom: 5px;
+        }
+        
+        .header h3 {
+            font-size: 18px;
+            margin-bottom: 10px;
+            font-weight: normal;
+        }
+        
+        .info {
+            margin-bottom: 30px;
+            padding: 15px;
+            background: #f8f9fc;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+        }
+        
+        .info table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+        
+        .info td {
+            padding: 5px;
+        }
+        
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-bottom: 30px;
+            font-size: 12px;
+        }
+        
+        th {
+            background: #667eea;
+            color: white;
+            padding: 12px;
+            font-size: 12px;
+            text-align: center;
+        }
+        
+        td {
+            padding: 8px;
+            border: 1px solid #ddd;
+            font-size: 11px;
+        }
+        
+        tr:nth-child(even) {
+            background: #f8f9fc;
+        }
+        
+        .footer {
+            margin-top: 50px;
+            text-align: right;
+        }
+        
+        .signature {
+            margin-top: 30px;
+            display: flex;
+            justify-content: space-between;
+        }
+        
+        .signature div {
+            width: 200px;
+        }
+        
+        .print-button {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            padding: 15px 30px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            border: none;
+            border-radius: 10px;
+            font-size: 16px;
+            font-weight: 600;
+            cursor: pointer;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.2);
+            z-index: 9999;
+        }
+        
+        .print-button:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 8px 25px rgba(0,0,0,0.3);
+        }
+        
+        .pdf-instruction {
+            position: fixed;
+            top: 20px;
+            right: 20px;
+            background: #f8d7da;
+            color: #721c24;
+            padding: 15px 25px;
+            border-radius: 10px;
+            border: 1px solid #f5c6cb;
+            z-index: 9999;
+        }
+        
+        .status-active {
+            color: #155724;
+            font-weight: bold;
+        }
+        
+        .status-inactive {
+            color: #721c24;
+            font-weight: bold;
+        }
+        
+        .inisial {
+            font-weight: bold;
+            background: #667eea;
+            color: white;
+            padding: 3px 8px;
+            border-radius: 12px;
+            display: inline-block;
+        }
+        
+        @media print {
+            .print-button, .pdf-instruction {
+                display: none;
+            }
+            
+            th {
+                background: #000 !important;
+                color: white !important;
+                -webkit-print-color-adjust: exact;
+                print-color-adjust: exact;
+            }
+            
+            .inisial {
+                background: #000 !important;
+                -webkit-print-color-adjust: exact;
+                print-color-adjust: exact;
+            }
+            
+            .info {
+                border: 1px solid #000;
+            }
+        }
+    </style>
+</head>
+<body>
+    <?php if ($type == 'pdf'): ?>
+    <div class="pdf-instruction">
+        <strong>📄 PDF Mode</strong><br>
+        <small>Klik kanan → Save as PDF</small>
+    </div>
+    <?php endif; ?>
+    
+    <button onclick="window.print()" class="print-button">
+        <i class="bi bi-printer"></i> <?php echo $type == 'pdf' ? 'Save as PDF' : 'Print'; ?>
+    </button>
+    
+    <div class="header">
+        <h1>WMS SYSTEM</h1>
+        <h3>LAPORAN DATA CHECKER</h3>
+        <p>Tanggal Cetak: <?php echo date('d/m/Y H:i:s'); ?></p>
+    </div>
+    
+    <div class="info">
+        <table>
+            <tr>
+                <td width="150"><strong>Total Checker</strong></td>
+                <td>: <?php echo $stats['total']; ?> orang</td>
+                <td width="150"><strong>Checker Aktif</strong></td>
+                <td>: <?php echo $stats['active']; ?> orang</td>
+            </tr>
+            <tr>
+                <td><strong>Dicetak Oleh</strong></td>
+                <td>: <?php echo $_SESSION['full_name']; ?> (<?php echo $_SESSION['username']; ?>)</td>
+                <td><strong>Checker Non-Aktif</strong></td>
+                <td>: <?php echo $stats['inactive']; ?> orang</td>
+            </tr>
+        </table>
+    </div>
+    
+    <table>
+        <thead>
+            <tr>
+                <th width="5%">No</th>
+                <th width="12%">ID Checker</th>
+                <th width="25%">Nama Checker</th>
+                <th width="10%">Inisial</th>
+                <th width="10%">Status</th>
+                <th width="18%">Total Transaksi</th>
+                <th width="20%">Tanggal Dibuat</th>
+            </tr>
+        </thead>
+        <tbody>
+            <?php if (count($checkers) > 0): ?>
+                <?php $no = 1; ?>
+                <?php foreach($checkers as $checker): ?>
+                <?php 
+                    $total_transaksi = $checker['total_rm_inbound'] + $checker['total_pm_inbound'] + $checker['total_fg_inbound'] +
+                                      $checker['total_rm_outbound'] + $checker['total_pm_outbound'] + $checker['total_fg_outbound'];
+                ?>
+                <tr>
+                    <td style="text-align: center;"><?php echo $no++; ?></td>
+                    <td style="text-align: center;"><?php echo $checker['checker_id']; ?></td>
+                    <td><?php echo $checker['nama_checker']; ?></td>
+                    <td style="text-align: center;">
+                        <span class="inisial"><?php echo $checker['inisial_checker']; ?></span>
+                    </td>
+                    <td style="text-align: center;">
+                        <?php if($checker['is_active']): ?>
+                            <span class="status-active">Aktif</span>
+                        <?php else: ?>
+                            <span class="status-inactive">Non-Aktif</span>
+                        <?php endif; ?>
+                    </td>
+                    <td style="text-align: center;"><?php echo $total_transaksi; ?> transaksi</td>
+                    <td style="text-align: center;"><?php echo date('d/m/Y H:i', strtotime($checker['created_at'])); ?></td>
+                </tr>
+                <?php endforeach; ?>
+            <?php else: ?>
+                <tr>
+                    <td colspan="7" style="text-align: center; padding: 50px;">
+                        <strong>TIDAK ADA DATA</strong>
+                    </td>
+                </tr>
+            <?php endif; ?>
+        </tbody>
+    </table>
+    
+    <div class="signature">
+        <div>
+            <p>Mengetahui,</p>
+            <p>Supervisor</p>
+            <br><br><br>
+            <p>(_____________________)</p>
+        </div>
+        <div>
+            <p>Dibuat oleh,</p>
+            <p><?php echo $_SESSION['full_name']; ?></p>
+            <br><br><br>
+            <p>(_____________________)</p>
+        </div>
+    </div>
+    
+    <?php if ($auto_print): ?>
+    <script>
+        window.onload = function() {
+            window.print();
+        }
+    </script>
+    <?php endif; ?>
+</body>
+</html>

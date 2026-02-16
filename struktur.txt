@@ -1,0 +1,593 @@
+Folder PATH listing for volume Windows-SSD
+Volume serial number is 6C30-D3CE
+C:.
+¦   .htaccess
+¦   access_control.php
+¦   checkers.php
+¦   composer.json
+¦   composer.lock
+¦   estimasi.php
+¦   fg_items.php
+¦   fg_release.php
+¦   fix_database.php
+¦   fix_residental_db.php
+¦   index.php
+¦   login.php
+¦   logout.php
+¦   logs.php
+¦   parameters.php
+¦   print_all_items_qr.php
+¦   print_all_qr_fg.php
+¦   print_checkers.php
+¦   print_fg_items.php
+¦   print_inbound.php
+¦   print_item_qr.php
+¦   print_outbound.php
+¦   print_parameters.php
+¦   print_qr.php
+¦   print_qr_fg.php
+¦   print_residental.php
+¦   print_suppliers.php
+¦   print_users.php
+¦   racking.php
+¦   residental.php
+¦   rm_inbound.php
+¦   rm_items.php
+¦   rm_outbound.php
+¦   rm_stock.php
+¦   struktur.txt
+¦   struktur_laragon.txt
+¦   suppliers.php
+¦   users.php
+¦   view_fg_item.php
+¦   view_inbound.php
+¦   view_item.php
+¦   view_outbound.php
+¦   view_residental.php
+¦   view_supplier.php
+¦   
++---config
+¦       config.php
+¦       database.php
+¦       database.sql
+¦       functions.php
+¦       permission.php
+¦       struktur sistem wms.txt
+¦       tambahan produksi struktur sistem wms.txt
+¦       
++---production
+¦       checker_produksi.php
+¦       dashboard_produksi.php
+¦       driver_forklift.php
+¦       group.php
+¦       input_bpb.php
+¦       monitoring_bpb.php
+¦       print_bpb.php
+¦       spv_produksi.php
+¦       
++---vendor
+    ¦   autoload.php
+    ¦   
+    +---composer
+    ¦       autoload_classmap.php
+    ¦       autoload_files.php
+    ¦       autoload_namespaces.php
+    ¦       autoload_psr4.php
+    ¦       autoload_real.php
+    ¦       autoload_static.php
+    ¦       ClassLoader.php
+    ¦       installed.json
+    ¦       installed.php
+    ¦       InstalledVersions.php
+    ¦       LICENSE
+    ¦       platform_check.php
+    ¦       
+    +---spipu
+    ¦   +---html2pdf
+    ¦       ¦   .gitignore
+    ¦       ¦   composer.json
+    ¦       ¦   html2pdf.class.php
+    ¦       ¦   README.md
+    ¦       ¦   _changelog.txt
+    ¦       ¦   _LGPL.txt
+    ¦       ¦   
+    ¦       +---examples
+    ¦       ¦   ¦   about.php
+    ¦       ¦   ¦   bookmark.php
+    ¦       ¦   ¦   exemple00.php
+    ¦       ¦   ¦   exemple01.php
+    ¦       ¦   ¦   exemple02.php
+    ¦       ¦   ¦   exemple03.php
+    ¦       ¦   ¦   exemple04.php
+    ¦       ¦   ¦   exemple05.php
+    ¦       ¦   ¦   exemple06.php
+    ¦       ¦   ¦   exemple07.php
+    ¦       ¦   ¦   exemple08.php
+    ¦       ¦   ¦   exemple09.php
+    ¦       ¦   ¦   exemple10.php
+    ¦       ¦   ¦   exemple11.php
+    ¦       ¦   ¦   exemple12.php
+    ¦       ¦   ¦   exemple13.php
+    ¦       ¦   ¦   forms.php
+    ¦       ¦   ¦   groups.php
+    ¦       ¦   ¦   js1.php
+    ¦       ¦   ¦   js2.php
+    ¦       ¦   ¦   js3.php
+    ¦       ¦   ¦   qrcode.php
+    ¦       ¦   ¦   radius.php
+    ¦       ¦   ¦   regle.php
+    ¦       ¦   ¦   svg.php
+    ¦       ¦   ¦   svg_tiger.php
+    ¦       ¦   ¦   svg_tree.php
+    ¦       ¦   ¦   ticket.php
+    ¦       ¦   ¦   utf8.php
+    ¦       ¦   ¦   
+    ¦       ¦   +---res
+    ¦       ¦           about.php
+    ¦       ¦           bas_page.png
+    ¦       ¦           exemple00.php
+    ¦       ¦           exemple01.php
+    ¦       ¦           exemple02.php
+    ¦       ¦           exemple03.php
+    ¦       ¦           exemple04.php
+    ¦       ¦           exemple05.php
+    ¦       ¦           exemple06.css
+    ¦       ¦           exemple06.php
+    ¦       ¦           exemple07a.php
+    ¦       ¦           exemple07b.php
+    ¦       ¦           exemple08.php
+    ¦       ¦           exemple09.png.php
+    ¦       ¦           exemple10.php
+    ¦       ¦           exemple10a.gif
+    ¦       ¦           exemple10b.jpg
+    ¦       ¦           exemple10c.gif
+    ¦       ¦           exemple11.php
+    ¦       ¦           exemple12.php
+    ¦       ¦           exemple13.php
+    ¦       ¦           forms.php
+    ¦       ¦           logo.gif
+    ¦       ¦           logo.png
+    ¦       ¦           off.png
+    ¦       ¦           puce.gif
+    ¦       ¦           puce2.gif
+    ¦       ¦           regle.png
+    ¦       ¦           svg.php
+    ¦       ¦           tcpdf_logo.jpg
+    ¦       ¦           
+    ¦       +---locale
+    ¦       ¦       ca.csv
+    ¦       ¦       cs.csv
+    ¦       ¦       da.csv
+    ¦       ¦       de.csv
+    ¦       ¦       en.csv
+    ¦       ¦       es.csv
+    ¦       ¦       fr.csv
+    ¦       ¦       it.csv
+    ¦       ¦       nl.csv
+    ¦       ¦       pt.csv
+    ¦       ¦       tr.csv
+    ¦       ¦       
+    ¦       +---test
+    ¦       ¦       generate.sh
+    ¦       ¦       
+    ¦       +---_class
+    ¦               exception.class.php
+    ¦               locale.class.php
+    ¦               myPdf.class.php
+    ¦               parsingCss.class.php
+    ¦               parsingHtml.class.php
+    ¦               tcpdfConfig.php
+    ¦               
+    +---tecnickcom
+        +---tcpdf
+            ¦   CHANGELOG.TXT
+            ¦   composer.json
+            ¦   LICENSE.TXT
+            ¦   README.md
+            ¦   tcpdf.php
+            ¦   tcpdf_autoconfig.php
+            ¦   tcpdf_barcodes_1d.php
+            ¦   tcpdf_barcodes_2d.php
+            ¦   tcpdf_import.php
+            ¦   tcpdf_parser.php
+            ¦   
+            +---config
+            ¦       tcpdf_config.php
+            ¦       
+            +---examples
+            ¦   ¦   example_001.php
+            ¦   ¦   example_002.php
+            ¦   ¦   example_003.php
+            ¦   ¦   example_004.php
+            ¦   ¦   example_005.php
+            ¦   ¦   example_006.php
+            ¦   ¦   example_007.php
+            ¦   ¦   example_008.php
+            ¦   ¦   example_009.php
+            ¦   ¦   example_010.php
+            ¦   ¦   example_011.php
+            ¦   ¦   example_012.pdf
+            ¦   ¦   example_012.php
+            ¦   ¦   example_013.php
+            ¦   ¦   example_014.php
+            ¦   ¦   example_015.php
+            ¦   ¦   example_016.php
+            ¦   ¦   example_017.php
+            ¦   ¦   example_018.php
+            ¦   ¦   example_019.php
+            ¦   ¦   example_020.php
+            ¦   ¦   example_021.php
+            ¦   ¦   example_022.php
+            ¦   ¦   example_023.php
+            ¦   ¦   example_024.php
+            ¦   ¦   example_025.php
+            ¦   ¦   example_026.php
+            ¦   ¦   example_027.php
+            ¦   ¦   example_028.php
+            ¦   ¦   example_029.php
+            ¦   ¦   example_030.php
+            ¦   ¦   example_031.php
+            ¦   ¦   example_032.php
+            ¦   ¦   example_033.php
+            ¦   ¦   example_034.php
+            ¦   ¦   example_035.php
+            ¦   ¦   example_036.php
+            ¦   ¦   example_037.php
+            ¦   ¦   example_038.php
+            ¦   ¦   example_039.php
+            ¦   ¦   example_040.php
+            ¦   ¦   example_041.php
+            ¦   ¦   example_042.php
+            ¦   ¦   example_043.php
+            ¦   ¦   example_044.php
+            ¦   ¦   example_045.php
+            ¦   ¦   example_046.php
+            ¦   ¦   example_047.php
+            ¦   ¦   example_048.php
+            ¦   ¦   example_049.php
+            ¦   ¦   example_050.php
+            ¦   ¦   example_051.php
+            ¦   ¦   example_052.php
+            ¦   ¦   example_053.php
+            ¦   ¦   example_054.php
+            ¦   ¦   example_055.php
+            ¦   ¦   example_056.php
+            ¦   ¦   example_057.php
+            ¦   ¦   example_058.php
+            ¦   ¦   example_059.php
+            ¦   ¦   example_060.php
+            ¦   ¦   example_061.php
+            ¦   ¦   example_062.php
+            ¦   ¦   example_063.php
+            ¦   ¦   example_064.php
+            ¦   ¦   example_065.php
+            ¦   ¦   index.php
+            ¦   ¦   tcpdf_include.php
+            ¦   ¦   
+            ¦   +---barcodes
+            ¦   ¦       example_1d_html.php
+            ¦   ¦       example_1d_png.php
+            ¦   ¦       example_1d_svg.php
+            ¦   ¦       example_1d_svgi.php
+            ¦   ¦       example_2d_datamatrix_html.php
+            ¦   ¦       example_2d_datamatrix_png.php
+            ¦   ¦       example_2d_datamatrix_svg.php
+            ¦   ¦       example_2d_datamatrix_svgi.php
+            ¦   ¦       example_2d_pdf417_html.php
+            ¦   ¦       example_2d_pdf417_png.php
+            ¦   ¦       example_2d_pdf417_svg.php
+            ¦   ¦       example_2d_pdf417_svgi.php
+            ¦   ¦       example_2d_qrcode_html.php
+            ¦   ¦       example_2d_qrcode_png.php
+            ¦   ¦       example_2d_qrcode_svg.php
+            ¦   ¦       example_2d_qrcode_svgi.php
+            ¦   ¦       tcpdf_barcodes_1d_include.php
+            ¦   ¦       tcpdf_barcodes_2d_include.php
+            ¦   ¦       
+            ¦   +---config
+            ¦   ¦       tcpdf_config_alt.php
+            ¦   ¦       
+            ¦   +---data
+            ¦   ¦   ¦   chapter_demo_1.txt
+            ¦   ¦   ¦   chapter_demo_2.txt
+            ¦   ¦   ¦   table_data_demo.txt
+            ¦   ¦   ¦   utf8test.txt
+            ¦   ¦   ¦   
+            ¦   ¦   +---cert
+            ¦   ¦           tcpdf.crt
+            ¦   ¦           tcpdf.fdf
+            ¦   ¦           tcpdf.p12
+            ¦   ¦           
+            ¦   +---images
+            ¦   ¦       alpha.png
+            ¦   ¦       image_demo.jpg
+            ¦   ¦       image_with_alpha.png
+            ¦   ¦       img.png
+            ¦   ¦       logo_example.gif
+            ¦   ¦       logo_example.jpg
+            ¦   ¦       logo_example.png
+            ¦   ¦       tcpdf_box.ai
+            ¦   ¦       tcpdf_box.svg
+            ¦   ¦       tcpdf_cell.png
+            ¦   ¦       tcpdf_logo.jpg
+            ¦   ¦       tcpdf_signature.png
+            ¦   ¦       testsvg.svg
+            ¦   ¦       tux.svg
+            ¦   ¦       _blank.png
+            ¦   ¦       
+            ¦   +---lang
+            ¦           afr.php
+            ¦           ara.php
+            ¦           aze.php
+            ¦           bel.php
+            ¦           bra.php
+            ¦           bul.php
+            ¦           cat.php
+            ¦           ces.php
+            ¦           chi.php
+            ¦           cym.php
+            ¦           dan.php
+            ¦           eng.php
+            ¦           est.php
+            ¦           eus.php
+            ¦           far.php
+            ¦           fra.php
+            ¦           ger.php
+            ¦           gle.php
+            ¦           glg.php
+            ¦           hat.php
+            ¦           heb.php
+            ¦           hrv.php
+            ¦           hun.php
+            ¦           hye.php
+            ¦           ind.php
+            ¦           ita.php
+            ¦           jpn.php
+            ¦           kat.php
+            ¦           kor.php
+            ¦           mkd.php
+            ¦           mlt.php
+            ¦           msa.php
+            ¦           nld.php
+            ¦           nob.php
+            ¦           pol.php
+            ¦           por.php
+            ¦           ron.php
+            ¦           rus.php
+            ¦           slv.php
+            ¦           spa.php
+            ¦           sqi.php
+            ¦           srp.php
+            ¦           swa.php
+            ¦           swe.php
+            ¦           ukr.php
+            ¦           urd.php
+            ¦           yid.php
+            ¦           zho.php
+            ¦           
+            +---fonts
+            ¦   ¦   aealarabiya.ctg.z
+            ¦   ¦   aealarabiya.php
+            ¦   ¦   aealarabiya.z
+            ¦   ¦   aefurat.ctg.z
+            ¦   ¦   aefurat.php
+            ¦   ¦   aefurat.z
+            ¦   ¦   cid0cs.php
+            ¦   ¦   cid0ct.php
+            ¦   ¦   cid0jp.php
+            ¦   ¦   cid0kr.php
+            ¦   ¦   courier.php
+            ¦   ¦   courierb.php
+            ¦   ¦   courierbi.php
+            ¦   ¦   courieri.php
+            ¦   ¦   dejavusans.ctg.z
+            ¦   ¦   dejavusans.php
+            ¦   ¦   dejavusans.z
+            ¦   ¦   dejavusansb.ctg.z
+            ¦   ¦   dejavusansb.php
+            ¦   ¦   dejavusansb.z
+            ¦   ¦   dejavusansbi.ctg.z
+            ¦   ¦   dejavusansbi.php
+            ¦   ¦   dejavusansbi.z
+            ¦   ¦   dejavusanscondensed.ctg.z
+            ¦   ¦   dejavusanscondensed.php
+            ¦   ¦   dejavusanscondensed.z
+            ¦   ¦   dejavusanscondensedb.ctg.z
+            ¦   ¦   dejavusanscondensedb.php
+            ¦   ¦   dejavusanscondensedb.z
+            ¦   ¦   dejavusanscondensedbi.ctg.z
+            ¦   ¦   dejavusanscondensedbi.php
+            ¦   ¦   dejavusanscondensedbi.z
+            ¦   ¦   dejavusanscondensedi.ctg.z
+            ¦   ¦   dejavusanscondensedi.php
+            ¦   ¦   dejavusanscondensedi.z
+            ¦   ¦   dejavusansextralight.ctg.z
+            ¦   ¦   dejavusansextralight.php
+            ¦   ¦   dejavusansextralight.z
+            ¦   ¦   dejavusansi.ctg.z
+            ¦   ¦   dejavusansi.php
+            ¦   ¦   dejavusansi.z
+            ¦   ¦   dejavusansmono.ctg.z
+            ¦   ¦   dejavusansmono.php
+            ¦   ¦   dejavusansmono.z
+            ¦   ¦   dejavusansmonob.ctg.z
+            ¦   ¦   dejavusansmonob.php
+            ¦   ¦   dejavusansmonob.z
+            ¦   ¦   dejavusansmonobi.ctg.z
+            ¦   ¦   dejavusansmonobi.php
+            ¦   ¦   dejavusansmonobi.z
+            ¦   ¦   dejavusansmonoi.ctg.z
+            ¦   ¦   dejavusansmonoi.php
+            ¦   ¦   dejavusansmonoi.z
+            ¦   ¦   dejavuserif.ctg.z
+            ¦   ¦   dejavuserif.php
+            ¦   ¦   dejavuserif.z
+            ¦   ¦   dejavuserifb.ctg.z
+            ¦   ¦   dejavuserifb.php
+            ¦   ¦   dejavuserifb.z
+            ¦   ¦   dejavuserifbi.ctg.z
+            ¦   ¦   dejavuserifbi.php
+            ¦   ¦   dejavuserifbi.z
+            ¦   ¦   dejavuserifcondensed.ctg.z
+            ¦   ¦   dejavuserifcondensed.php
+            ¦   ¦   dejavuserifcondensed.z
+            ¦   ¦   dejavuserifcondensedb.ctg.z
+            ¦   ¦   dejavuserifcondensedb.php
+            ¦   ¦   dejavuserifcondensedb.z
+            ¦   ¦   dejavuserifcondensedbi.ctg.z
+            ¦   ¦   dejavuserifcondensedbi.php
+            ¦   ¦   dejavuserifcondensedbi.z
+            ¦   ¦   dejavuserifcondensedi.ctg.z
+            ¦   ¦   dejavuserifcondensedi.php
+            ¦   ¦   dejavuserifcondensedi.z
+            ¦   ¦   dejavuserifi.ctg.z
+            ¦   ¦   dejavuserifi.php
+            ¦   ¦   dejavuserifi.z
+            ¦   ¦   freemono.ctg.z
+            ¦   ¦   freemono.php
+            ¦   ¦   freemono.z
+            ¦   ¦   freemonob.ctg.z
+            ¦   ¦   freemonob.php
+            ¦   ¦   freemonob.z
+            ¦   ¦   freemonobi.ctg.z
+            ¦   ¦   freemonobi.php
+            ¦   ¦   freemonobi.z
+            ¦   ¦   freemonoi.ctg.z
+            ¦   ¦   freemonoi.php
+            ¦   ¦   freemonoi.z
+            ¦   ¦   freesans.ctg.z
+            ¦   ¦   freesans.php
+            ¦   ¦   freesans.z
+            ¦   ¦   freesansb.ctg.z
+            ¦   ¦   freesansb.php
+            ¦   ¦   freesansb.z
+            ¦   ¦   freesansbi.ctg.z
+            ¦   ¦   freesansbi.php
+            ¦   ¦   freesansbi.z
+            ¦   ¦   freesansi.ctg.z
+            ¦   ¦   freesansi.php
+            ¦   ¦   freesansi.z
+            ¦   ¦   freeserif.ctg.z
+            ¦   ¦   freeserif.php
+            ¦   ¦   freeserif.z
+            ¦   ¦   freeserifb.ctg.z
+            ¦   ¦   freeserifb.php
+            ¦   ¦   freeserifb.z
+            ¦   ¦   freeserifbi.ctg.z
+            ¦   ¦   freeserifbi.php
+            ¦   ¦   freeserifbi.z
+            ¦   ¦   freeserifi.ctg.z
+            ¦   ¦   freeserifi.php
+            ¦   ¦   freeserifi.z
+            ¦   ¦   helvetica.php
+            ¦   ¦   helveticab.php
+            ¦   ¦   helveticabi.php
+            ¦   ¦   helveticai.php
+            ¦   ¦   hysmyeongjostdmedium.php
+            ¦   ¦   kozgopromedium.php
+            ¦   ¦   kozminproregular.php
+            ¦   ¦   msungstdlight.php
+            ¦   ¦   pdfacourier.php
+            ¦   ¦   pdfacourier.z
+            ¦   ¦   pdfacourierb.php
+            ¦   ¦   pdfacourierb.z
+            ¦   ¦   pdfacourierbi.php
+            ¦   ¦   pdfacourierbi.z
+            ¦   ¦   pdfacourieri.php
+            ¦   ¦   pdfacourieri.z
+            ¦   ¦   pdfahelvetica.php
+            ¦   ¦   pdfahelvetica.z
+            ¦   ¦   pdfahelveticab.php
+            ¦   ¦   pdfahelveticab.z
+            ¦   ¦   pdfahelveticabi.php
+            ¦   ¦   pdfahelveticabi.z
+            ¦   ¦   pdfahelveticai.php
+            ¦   ¦   pdfahelveticai.z
+            ¦   ¦   pdfasymbol.php
+            ¦   ¦   pdfasymbol.z
+            ¦   ¦   pdfatimes.php
+            ¦   ¦   pdfatimes.z
+            ¦   ¦   pdfatimesb.php
+            ¦   ¦   pdfatimesb.z
+            ¦   ¦   pdfatimesbi.php
+            ¦   ¦   pdfatimesbi.z
+            ¦   ¦   pdfatimesi.php
+            ¦   ¦   pdfatimesi.z
+            ¦   ¦   pdfazapfdingbats.php
+            ¦   ¦   pdfazapfdingbats.z
+            ¦   ¦   stsongstdlight.php
+            ¦   ¦   symbol.php
+            ¦   ¦   times.php
+            ¦   ¦   timesb.php
+            ¦   ¦   timesbi.php
+            ¦   ¦   timesi.php
+            ¦   ¦   uni2cid_ac15.php
+            ¦   ¦   uni2cid_ag15.php
+            ¦   ¦   uni2cid_aj16.php
+            ¦   ¦   uni2cid_ak12.php
+            ¦   ¦   zapfdingbats.php
+            ¦   ¦   
+            ¦   +---ae_fonts_2.0
+            ¦   ¦       ChangeLog
+            ¦   ¦       ChangeLog.9745.BAK
+            ¦   ¦       COPYING
+            ¦   ¦       README
+            ¦   ¦       
+            ¦   +---dejavu-fonts-ttf-2.33
+            ¦   ¦       AUTHORS
+            ¦   ¦       BUGS
+            ¦   ¦       langcover.txt
+            ¦   ¦       LICENSE
+            ¦   ¦       NEWS
+            ¦   ¦       README
+            ¦   ¦       status.txt
+            ¦   ¦       unicover.txt
+            ¦   ¦       
+            ¦   +---dejavu-fonts-ttf-2.34
+            ¦   ¦       AUTHORS
+            ¦   ¦       BUGS
+            ¦   ¦       langcover.txt
+            ¦   ¦       LICENSE
+            ¦   ¦       NEWS
+            ¦   ¦       README
+            ¦   ¦       status.txt
+            ¦   ¦       unicover.txt
+            ¦   ¦       
+            ¦   +---freefont-20100919
+            ¦   ¦       AUTHORS
+            ¦   ¦       ChangeLog
+            ¦   ¦       COPYING
+            ¦   ¦       CREDITS
+            ¦   ¦       INSTALL
+            ¦   ¦       README
+            ¦   ¦       
+            ¦   +---freefont-20120503
+            ¦           AUTHORS
+            ¦           ChangeLog
+            ¦           ChangeLog.10070.BAK
+            ¦           COPYING
+            ¦           CREDITS
+            ¦           INSTALL
+            ¦           README
+            ¦           TROUBLESHOOTING
+            ¦           USAGE
+            ¦           
+            +---include
+            ¦   ¦   sRGB.icc
+            ¦   ¦   tcpdf_colors.php
+            ¦   ¦   tcpdf_filters.php
+            ¦   ¦   tcpdf_fonts.php
+            ¦   ¦   tcpdf_font_data.php
+            ¦   ¦   tcpdf_images.php
+            ¦   ¦   tcpdf_static.php
+            ¦   ¦   
+            ¦   +---barcodes
+            ¦           datamatrix.php
+            ¦           pdf417.php
+            ¦           qrcode.php
+            ¦           
+            +---tools
+                    .htaccess
+                    convert_fonts_examples.txt
+                    tcpdf_addfont.php
+                    

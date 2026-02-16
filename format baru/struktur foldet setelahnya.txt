@@ -1,0 +1,30 @@
+wms/
+├── layouts/
+│   ├── header.php
+│   ├── sidebar.php
+│   ├── footer.php
+│   └── page_template.php (optional)
+├── index.php (sudah diubah)
+├── rm_items.php (akan diubah)
+├── rm_inbound.php (akan diubah)
+├── rm_outbound.php (akan diubah)
+├── rm_stock.php (akan diubah)
+├── pm_items.php (akan diubah)
+├── pm_inbound.php (akan diubah)
+├── pm_outbound.php (akan diubah)
+├── pm_stock.php (akan diubah)
+├── fg_items.php (akan diubah)
+├── fg_inbound.php (akan diubah)
+├── fg_outbound.php (akan diubah)
+├── fg_release.php (akan diubah)
+├── fg_stock.php (akan diubah)
+├── racking.php (akan diubah)
+├── residental.php (akan diubah)
+├── estimasi.php (akan diubah)
+├── users.php (akan diubah)
+├── checkers.php (akan diubah)
+├── suppliers.php (akan diubah)
+├── spv.php (akan diubah)
+├── parameters.php (akan diubah)
+├── logs.php (akan diubah)
+└── logout.php (tetap sama)

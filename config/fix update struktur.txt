@@ -1,0 +1,47 @@
+MAIN
+├── Dashboard Inventory
+│   └── Dashboard View Inventory (index.php)
+└── Dashboard Produksi (production/dashboard_produksi.php)
+
+INVENTORY
+├── Raw Material
+│   ├── Master Item (rm_items.php)
+│   ├── Barang Masuk (rm_inbound.php)
+│   ├── Barang Keluar (rm_outbound.php)
+│   └── Stock Report (rm_stock.php)
+├── Packaging Material
+│   ├── Master Item (pm_items.php)
+│   ├── Barang Masuk (pm_inbound.php)
+│   ├── Barang Keluar (pm_outbound.php)
+│   └── Stock Report (pm_stock.php)
+└── Finish Goods
+    ├── Master Item (fg_items.php)
+    ├── Barang Masuk (fg_inbound.php)
+    ├── Barang Keluar (fg_outbound.php)
+    ├── Racking (racking.php)
+    ├── Lab Release (fg_release.php)
+    └── Stock Report (fg_stock.php)
+
+OPERATIONS
+├── Residentals (residental.php)
+└── Estimasi Kebutuhan (estimasi.php)
+
+PRODUCTION
+├── Dashboard Produksi (production/dashboard_produksi.php)
+├── SPV Produksi (production/spv_produksi.php)
+├── Driver Forklift (production/driver_forklift.php)
+├── Group (production/group.php)
+├── Checker Produksi (production/checker_produksi.php)
+├── Input BPB (production/input_bpb.php)
+└── Monitoring BPB (production/monitoring_bpb.php)
+
+ADMINISTRATOR
+├── Users (users.php)
+├── Hak Akses (access_control.php)
+├── Checkers (checkers.php)
+├── Suppliers (suppliers.php)
+├── Supervisor (spv.php)
+├── Parameters (parameters.php)
+└── Activity Logs (logs.php)
+
+LOGOUT (logout.php)
